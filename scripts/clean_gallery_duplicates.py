@@ -9,6 +9,8 @@ def run_deduplication():
     with open('dist/js/flow_nanobanana_data.js', 'r', encoding='utf-8') as f:
         text = f.read()
     import re
+import utils.transport
+import utils.session
     m = re.search(r'const flowNanobananaData = ({.*?});\s*$', text, re.DOTALL)
     catalog = json.loads(m.group(1))['catalog']
     

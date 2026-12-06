@@ -40,7 +40,7 @@ function renderHeaderAndFooter(){
       <div class="promo">${t.promoBar}</div>
       <header class="shop-head">
         <div class="head-row">
-          <a class="logo" href="index.html" aria-label="Lil David, inicio"><img src="assets/logo%20(3).png?v=20261206" alt="Lil David"></a>
+          <a class="logo" href="index.html" aria-label="Lil David, inicio"><img src="assets/logo.png?v=20261206" alt="Lil David"></a>
           <div class="head-right-group">
             <div class="lang-toggle-wrap header-lang" role="group" aria-label="Idioma / Language">${langButtonsHtml(currentLang)}</div>
             <form class="head-search" role="search" action="novedades.html">
@@ -63,7 +63,7 @@ function renderHeaderAndFooter(){
   if(siteFooter){
     siteFooter.innerHTML=`
       <footer class="footer">
-        <a class="footer-logo" href="index.html" aria-label="Lil David, inicio"><img src="assets/logo%20(3).png?v=20261206" alt="Lil David"></a>
+        <a class="footer-logo" href="index.html" aria-label="Lil David, inicio"><img src="assets/logo.png?v=20261206" alt="Lil David"></a>
         <div>
           <h3>${t.footer.store}</h3>
           <a href="novedades.html">${t.nav.novedades}</a>

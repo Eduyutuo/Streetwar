@@ -13,6 +13,17 @@ const pages=[
 const current=location.pathname.split('/').pop()||'index.html';
 const searchQuery=(new URLSearchParams(location.search).get('q')||'').replace(/[&<>"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[char]));
 
+function langButtonsHtml(currentLang){
+  return [
+    ['es','ES','Español'],
+    ['en','EN','English']
+  ].map(([code,label,title])=>`
+    <button type="button" class="lang-btn ${currentLang===code?'active':''}" data-lang-btn="${code}" title="${title}" aria-label="${title}">
+      <img src="assets/idioma/${label}.webp" alt="${label}" class="lang-flag">
+      <span class="lang-code">${label}</span>
+    </button>`).join('');
+}
+
 function renderHeaderAndFooter(){
   const t = (window.RITMO_I18N && window.RITMO_I18N.getT()) || {
     promoBar: 'CATÁLOGO DE ZAPATILLAS ACTUALIZADO ✦ JORDAN Y NIKE',
@@ -29,18 +40,9 @@ function renderHeaderAndFooter(){
       <div class="promo">${t.promoBar}</div>
       <header class="shop-head">
         <div class="head-row">
-          <a class="logo" href="index.html" aria-label="Lil David, inicio"><img src="assets/LOGO.svg" alt="Lil David"></a>
+          <a class="logo" href="index.html" aria-label="Lil David, inicio"><img src="assets/logo%20(3).png?v=20261206" alt="Lil David"></a>
           <div class="head-right-group">
-            <div class="lang-toggle-wrap header-lang" role="group" aria-label="Idioma / Language">
-              <button type="button" class="lang-btn ${currentLang==='es'?'active':''}" data-lang-btn="es" title="Español" aria-label="Español">
-                <img src="assets/idioma/ES.webp" alt="ES" class="lang-flag">
-                <span class="lang-code">ES</span>
-              </button>
-              <button type="button" class="lang-btn ${currentLang==='en'?'active':''}" data-lang-btn="en" title="English" aria-label="English">
-                <img src="assets/idioma/EN.webp" alt="EN" class="lang-flag">
-                <span class="lang-code">EN</span>
-              </button>
-            </div>
+            <div class="lang-toggle-wrap header-lang" role="group" aria-label="Idioma / Language">${langButtonsHtml(currentLang)}</div>
             <form class="head-search" role="search" action="novedades.html">
               <label class="sr-only" for="catalog-search">${t.searchPlaceholder}</label>
               <input id="catalog-search" name="q" type="search" autocomplete="off" placeholder="${t.searchPlaceholder}" value="${searchQuery}">
@@ -52,16 +54,7 @@ function renderHeaderAndFooter(){
           <div class="shop-nav-links">
             ${pages.map(([u,key])=>`<a href="${u}" class="${current===u?'active':''}">${t.nav[key]||key.toUpperCase()}</a>`).join('')}
           </div>
-          <div class="lang-toggle-wrap nav-lang" role="group" aria-label="Idioma / Language">
-            <button type="button" class="lang-btn ${currentLang==='es'?'active':''}" data-lang-btn="es" title="Español" aria-label="Español">
-              <img src="assets/idioma/ES.webp" alt="ES" class="lang-flag">
-              <span class="lang-code">ES</span>
-            </button>
-            <button type="button" class="lang-btn ${currentLang==='en'?'active':''}" data-lang-btn="en" title="English" aria-label="English">
-              <img src="assets/idioma/EN.webp" alt="EN" class="lang-flag">
-              <span class="lang-code">EN</span>
-            </button>
-          </div>
+          <div class="lang-toggle-wrap nav-lang" role="group" aria-label="Idioma / Language">${langButtonsHtml(currentLang)}</div>
         </nav>
       </header>`;
   }
@@ -70,7 +63,7 @@ function renderHeaderAndFooter(){
   if(siteFooter){
     siteFooter.innerHTML=`
       <footer class="footer">
-        <a class="footer-logo" href="index.html" aria-label="Lil David, inicio"><img src="assets/LOGO.svg" alt="Lil David"></a>
+        <a class="footer-logo" href="index.html" aria-label="Lil David, inicio"><img src="assets/logo%20(3).png?v=20261206" alt="Lil David"></a>
         <div>
           <h3>${t.footer.store}</h3>
           <a href="novedades.html">${t.nav.novedades}</a>
@@ -108,7 +101,6 @@ window.addEventListener('languagechange', () => {
   renderHeaderAndFooter();
 });
 
-document.querySelectorAll('.heart').forEach(btn=>btn.addEventListener('click',()=>{const t=document.querySelector('.toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}));
 document.querySelectorAll('.filter-bar button').forEach(btn=>btn.addEventListener('click',()=>{btn.parentElement.querySelectorAll('button').forEach(x=>x.classList.remove('active'));btn.classList.add('active')}));
 
 // Inject search and shadow styles if not present

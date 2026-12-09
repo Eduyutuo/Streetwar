@@ -1,8 +1,8 @@
 // ============================================================================
 // STREETWAR 3D & 360° INTERACTIVO
 // ============================================================================
-// Método 1 (Visor 360° Turntable por ángulos + Tilt + Zoom): todos los modelos del catálogo
-// Método 2 (3D Real .GLB Multi-Vista): id 0 (IX6180-100) y id 14 (IW2872-700)
+// Método 1 (Visor 360° Turntable por ángulos + Tilt + Zoom): fallback sin .GLB
+// Método 2 (3D Real .GLB Multi-Vista): catálogo completo (0..44) y PBR (0, 1, 13)
 // ============================================================================
 
 window.STREETWAR_3D_DEMO = {
@@ -60,10 +60,6 @@ window.STREETWAR_3D_DEMO = {
     13: { sku: 'CT3839-100', model: 'assets/models/pbr/CT3839-100.glb', b64Key: 'pbr_CT3839-100' }
   },
 
-  isSpinEnabled(pIndex) {
-    return !this.method2_glb[pIndex];
-  },
-
   getSortRank(pIndex) {
     const order = [0, 1, 13];
     const pos = order.indexOf(Number(pIndex));
@@ -78,10 +74,6 @@ window.STREETWAR_3D_DEMO = {
       return '<span class="badge-3d-demo badge-3d-glb">3D GLB</span>';
     }
     return '<span class="badge-3d-demo badge-3d-360">360°</span>';
-  },
-
-  initTiltCards() {
-    // Método 3 desactivado: se usan únicamente Método 1 (360° catálogo) y Método 2 (.GLB en 2 modelos)
   },
 
   // ── MÉTODO 2: Visor 3D Real (.GLB) con <model-viewer> ──

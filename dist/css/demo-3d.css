@@ -31,56 +31,6 @@
   color: #c7ff16;
 }
 
-.badge-3d-tilt {
-  background: #c7ff16;
-  color: #111111;
-}
-
-/* ── MÉTODO 3: Tarjetas 3D Interactivas (Tilt + Parallax + Profundidad Z) ── */
-.product.demo-tilt-3d {
-  transform-style: preserve-3d;
-  perspective: 950px;
-  will-change: transform;
-  transition: transform 0.16s ease-out, box-shadow 0.25s ease, border-color 0.2s ease;
-}
-
-.product.demo-tilt-3d .product-media {
-  transform-style: preserve-3d;
-  overflow: visible;
-  position: relative;
-}
-
-.product.demo-tilt-3d .demo-tilt-glare {
-  position: absolute;
-  inset: 0;
-  border-radius: 16px 16px 0 0;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 0.25s ease;
-  background: radial-gradient(circle at 50% 50%, rgba(199, 255, 22, 0.22), rgba(7, 87, 232, 0.08) 45%, transparent 72%);
-  z-index: 4;
-}
-
-.product.demo-tilt-3d.is-tilting .demo-tilt-glare {
-  opacity: 1;
-}
-
-.product.demo-tilt-3d .main-card-img {
-  transform-style: preserve-3d;
-  transition: transform 0.16s ease-out, filter 0.25s ease;
-}
-
-.product.demo-tilt-3d.is-tilting .main-card-img {
-  filter: drop-shadow(0 24px 26px rgba(0, 0, 0, 0.24));
-}
-
-.product.demo-tilt-3d .product-info-box {
-  transform: translateZ(14px);
-  background: #ffffff;
-  position: relative;
-  z-index: 3;
-}
-
 /* ── MÉTODO 1 y 2: Barra de control en producto.html ── */
 .detail-gallery.is-glb-only {
   grid-template-columns: minmax(0, 1fr);

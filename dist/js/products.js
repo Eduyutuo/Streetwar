@@ -34,16 +34,30 @@ const inventory=[
 {group:'E',category:'Nike Basketball',name:'Nike LeBron Witness 9',sizes:'40–41',price:360,audience:'Hombre',image:'',source:'https://www.nike.com/t/lebron-witness-9-basketball-shoes-h9SkAFPT'},
 {group:'E',category:'Nike Air Force 1',name:'Nike Air Force 1 Rust Pink / Metallic Red',sizes:'36–38',price:446,audience:'Mujer',image:'products/air-force-1-rust-pink.webp',source:'https://www.nike.com/w/complete-the-wnba-fan-look-shoes-4cbgmzom6bzy7ok'},
 {group:'E',category:'Nike Shox',name:'Nike Shox R4 College Grey / Volt',sizes:'35–38',price:514,audience:'Unisex',image:'products/shox-r4-college-grey.jpg',source:'https://www.nike.com/mx/w/calzado-1v79xz3r09wz9hh0lzy7ok'},
-{group:'F',category:'Jordan Retro 5',name:'Air Jordan 5 Retro “Halloween”',sizes:'36–38 / 39–41',price:null,audience:'Unisex',image:'',sku:'HQ7980-001',source:'http://nike.com.pe/air-jordan-5-retro-haloween-zapatillas-para-hombre/hq7978-001/11112211015.html',note:'No tomar en cuenta la última imagen. Poner fondo blanco.'},
-{group:'F',category:'Jordan Retro 4',name:'Air Jordan 4 Retro “Flight Club”',sizes:'36–38 / 40–43',price:null,audience:'Unisex',image:'',sku:'IM4026-100',source:'https://www.ebay.com/itm/287072006055',note:'No tomar en cuenta las últimas 4 imágenes.'},
-{group:'F',category:'Jordan Retro 4',name:'Air Jordan 4 Retro “She’s A Star”',sizes:'36–37.5 / 36–38',price:null,audience:'Mujer',image:'',sku:'IO2829-600',source:'https://thesolesupplier.co.uk/release-dates/nike/air-jordan-4/air-jordan-4-retro-gs-shes-a-star/',note:''},
-{group:'F',category:'Jordan 1',name:'Air Jordan 1 Mid SE Black / Opti Yellow / Silver',sizes:'36–38',price:null,audience:'Mujer',image:'',sku:'IV6811-001',source:'https://www.bbbranded.com/products/y-air-jordan-1-mid-se-iv6811-001',note:''},
-{group:'F',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low Rojo Pasión / Neblina Gris / White / Black',sizes:'39–41',price:null,audience:'Hombre',image:'',sku:'IR0519-600',source:'https://www.nike.com.pe/air-jordan-4-retro-zapatillas-para-hombre/fq8138-600/11084881021.html',note:''},
-{group:'F',category:'Air Jordan 1 Low',name:'Air Jordan 1 Retro Low OG “Banned”',sizes:'36–38 / 37–38',price:null,audience:'Unisex',image:'',sku:'IW6277-001',source:'https://www.shiekh.com/jordan-grade-school-air-jordan-1-low-og-black-red-iw6277-001.html',note:''},
-{group:'F',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low Black / University Red',sizes:'39–42',price:null,audience:'Hombre',image:'',sku:'IR0519-003',source:'https://www.kickscrew.com/products/gs-air-jordan-son-of-mars-low-black-university-red-ir0519-003',note:''},
-{group:'G',category:'Jordan Hybrid / Otros',name:'Jordan Max Aura Cool Grey / Gym Red / Black / White',sizes:'38–40',price:null,audience:'Hombre',image:'',sku:'AQ9214-012',source:'https://zapatos.es/p/zapatos-nike-jordan-max-aura-gs-aq9214-012-cool-grey-gym-red-black-white',note:''},
-{group:'G',category:'Nike Air Force 1',name:'Nike Air Force 1 ’07 Premium “Flowers”',sizes:'36–39',price:null,audience:'Mujer',image:'',sku:'IB6644-001',source:'https://skstore.eu/en/nike-air-force-1-07-premium-black-shoes.html',note:''},
-{group:'G',category:'Nike Air Force 1',name:'Nike Air Force 1 Obsidiana / Azul Difuso / Perla Suave / Aluminio',sizes:'36–39',price:null,audience:'Mujer',image:'',sku:'IM6969-451',source:'https://www.nike.com/us/es/t/tenis-para-ninos-grandes-nike-air-force-1-3JNSvS/IM6969-451',note:'Poner fondo blanco.'}
+{group:'F',category:'Jordan Retro 5',name:'Air Jordan 5 Retro “Halloween”',sizes:'36–38 / 39–41',price:1100,audience:'Unisex',image:'',sku:'HQ7980-001',source:'http://nike.com.pe/air-jordan-5-retro-haloween-zapatillas-para-hombre/hq7978-001/11112211015.html',note:'No tomar en cuenta la última imagen. Poner fondo blanco.'},
+{group:'F',category:'Jordan Retro 4',name:'Air Jordan 4 Retro “Flight Club”',sizes:'36–38 / 40–43',price:1200,audience:'Unisex',image:'',sku:'IM4026-100',source:'https://www.ebay.com/itm/287072006055',note:'No tomar en cuenta las últimas 4 imágenes.'},
+{group:'F',category:'Jordan Retro 4',name:'Air Jordan 4 Retro “She’s A Star”',sizes:'36–37.5 / 36–38',price:620,audience:'Mujer',image:'',sku:'IO2829-600',source:'https://thesolesupplier.co.uk/release-dates/nike/air-jordan-4/air-jordan-4-retro-gs-shes-a-star/',note:''},
+{group:'F',category:'Jordan 1',name:'Air Jordan 1 Mid SE Black / Opti Yellow / Silver',sizes:'36–38',price:483,audience:'Mujer',image:'',sku:'IV6811-001',source:'https://www.bbbranded.com/products/y-air-jordan-1-mid-se-iv6811-001',note:''},
+{group:'F',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low Rojo Pasión / Neblina Gris / White / Black',sizes:'39–41',price:586,audience:'Hombre',image:'',sku:'IR0519-600',source:'https://www.nike.com.pe/air-jordan-4-retro-zapatillas-para-hombre/fq8138-600/11084881021.html',note:''},
+{group:'F',category:'Air Jordan 1 Low',name:'Air Jordan 1 Retro Low OG “Banned”',sizes:'36–38 / 37–38',price:446,audience:'Unisex',image:'',sku:'IW6277-001',source:'https://www.shiekh.com/jordan-grade-school-air-jordan-1-low-og-black-red-iw6277-001.html',note:''},
+{group:'F',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low Black / University Red',sizes:'39–42',price:690,audience:'Hombre',image:'',sku:'IR0519-003',source:'https://www.kickscrew.com/products/gs-air-jordan-son-of-mars-low-black-university-red-ir0519-003',note:''},
+{group:'G',category:'Jordan Hybrid / Otros',name:'Jordan Max Aura Cool Grey / Gym Red / Black / White',sizes:'38–40',price:689,audience:'Hombre',image:'',sku:'AQ9214-012',source:'https://zapatos.es/p/zapatos-nike-jordan-max-aura-gs-aq9214-012-cool-grey-gym-red-black-white',note:''},
+{group:'G',category:'Nike Air Force 1',name:'Nike Air Force 1 ’07 Premium “Flowers”',sizes:'36–39',price:620,audience:'Mujer',image:'',sku:'IB6644-001',source:'https://skstore.eu/en/nike-air-force-1-07-premium-black-shoes.html',note:''},
+{group:'G',category:'Nike Air Force 1',name:'Nike Air Force 1 Obsidiana / Azul Difuso / Perla Suave / Aluminio',sizes:'36–39',price:517,audience:'Mujer',image:'',sku:'IM6969-451',source:'https://www.nike.com/us/es/t/tenis-para-ninos-grandes-nike-air-force-1-3JNSvS/IM6969-451',note:'Poner fondo blanco.'},
+{group:'G',category:'Jordan Retro 1',name:'Air Jordan 1 Mid SE “Space Jam”',sizes:'40–43',price:827,audience:'Unisex',image:'productos/IX6374-001/01-lateral.webp',sku:'IX6374-001',source:'https://stockx.com/air-jordan-1-mid-se-space-jam-air-bugs',note:''},
+{group:'G',category:'Air Jordan 1 Low',name:'Air Jordan 1 Retro Low OG “Chicago”',sizes:'37–40',price:480,audience:'Unisex',image:'productos/HQ6999-600/01-lateral.webp',sku:'HQ6999-600',source:'https://stockx.com/air-jordan-1-retro-low-og-chicago-2025',note:''},
+{group:'G',category:'Air Jordan 1 Low',name:'Air Jordan 1 Low SE “Magic Ball”',sizes:'40–42',price:761,audience:'Unisex',image:'productos/IX6375-001/01-lateral.webp',sku:'IX6375-001',source:'https://stockx.com/air-jordan-1-low-se-space-jam-magic-ball',note:''},
+{group:'G',category:'Jordan Retro 14',name:'Air Jordan 14 Retro “Forest Green”',sizes:'40–42',price:1050,audience:'Unisex',image:'productos/487471-300/01-lateral.webp',sku:'487471-300',source:'https://stockx.com/air-jordan-14-retro-white-forest-green-2026',note:''},
+{group:'H',category:'Air Jordan 1 Low',name:'Air Jordan 1 Low Method Of Make',sizes:'35.5–38',price:619,audience:'Mujer',image:'productos/HQ2186-100/01-lateral.webp',sku:'HQ2186-100',source:'https://stockx.com/air-jordan-1-low-method-of-make-legend-light-brown-womens',note:''},
+{group:'H',category:'Nike Air Force 1',name:'Nike Air Force 1 Low “What The LA”',sizes:'40–41',price:1137,audience:'Hombre',image:'productos/CT1117-100/01-lateral.webp',sku:'CT1117-100',source:'https://stockx.com/nike-air-force-1-low-what-the-la',note:''},
+{group:'H',category:'Jordan Retro 4',name:'Air Jordan 4 Retro “Toro Bravo”',sizes:'40–42',price:964,audience:'Hombre',image:'productos/FQ8138-600/01-lateral.webp',sku:'FQ8138-600',source:'https://stockx.com/air-jordan-4-retro-toro-bravo-2026',note:''},
+{group:'H',category:'Jordan Retro 4',name:'Air Jordan 4 Retro OG Nigel Sylvester “Brick After Brick”',sizes:'40–42',price:1300,audience:'Hombre',image:'productos/IQ8055-100/01-lateral.webp',sku:'IQ8055-100',source:'https://stockx.com/air-jordan-4-retro-og-nigel-sylvester-brick-after-brick',note:''},
+{group:'H',category:'Jordan Retro 4',name:'Air Jordan 4 Retro “Lakers”',sizes:'40–42',price:1200,audience:'Hombre',image:'productos/FV5029-500/01-lateral.webp',sku:'FV5029-500',source:'https://stockx.com/air-jordan-4-retro-lakers',note:''},
+{group:'H',category:'Jordan Retro 1',name:'Air Jordan 1 Retro Low OG SP Travis Scott “Medium Olive”',sizes:'40–42',price:3445,audience:'Hombre',image:'productos/DM7866-200/01-lateral.webp',sku:'DM7866-200',source:'https://stockx.com/air-jordan-1-retro-low-og-sp-travis-scott-medium-olive',note:''},
+{group:'H',category:'Jordan Retro 4',name:'Air Jordan 4 Retro “Lakers” GS',sizes:'38–39',price:689,audience:'Unisex',image:'productos/IB4171-500/01-lateral.webp',sku:'IB4171-500',source:'https://stockx.com/air-jordan-4-retro-lakers-gs',note:''},
+{group:'I',category:'Nike V5 RNR',name:'Nike V5 RNR “Game Day”',sizes:'37–40',price:520,audience:'Unisex',image:'productos/IV5728-657/01-lateral.webp',sku:'IV5728-657',source:'https://stockx.com/nike-v5-rnr-jackie-robinson-day',note:''},
+{group:'I',category:'Nike V5 RNR',name:'Nike V5 RNR Womens',sizes:'35–39',price:482,audience:'Mujer',image:'productos/II6294-600/01-lateral.webp',sku:'II6294-600',source:'https://stockx.com/nike-air-max-90-premium-mixtape-side-a',note:''},
+{group:'I',category:'Nike Air Force 1',name:'Nike Air Force 1 Low Retro Premium',sizes:'35–39',price:533,audience:'Mujer',image:'productos/IR0871-600/01-lateral.webp',sku:'IR0871-600',source:'https://stockx.com/nike-air-force-1-low-retro-premium-ribbon-lace-hydrogen-blue-womens',note:''}
 ];
 // Códigos, enlaces y observaciones tomados exclusivamente de SNKRS (1).xlsx.
 const spreadsheetMetadata=[
@@ -84,72 +98,6 @@ const spreadsheetMetadata=[
   ['CW2626-008','https://www.footlocker.com/product/~/W2626008.html','Poner fondo blanco.']
 ];
 spreadsheetMetadata.forEach(([sku,source,note],index)=>Object.assign(inventory[index],{sku,source,note}));
-// La tarjeta y la ficha comienzan con la misma primera toma del modelo.
-// Todas las tarjetas cargan una versión de alta resolución del mismo ángulo principal.
-inventory.forEach((product,index)=>{product.image=`hq/product-${index}.webp`});
-inventory[7].image='real/son-of-mars.webp';
-inventory[2].image='products/max-aura-official-1.jpg';
-inventory[16].image='products/tour-yellow-main.webp';
-inventory[4].image='products/flight-legacy-2.jpg';
-// Todas las tarjetas del catálogo usan la primera toma generada sobre fondo blanco.
-
-// Fotografías originales recibidas. La primera toma de cada conjunto se usa
-// también como imagen principal en las tarjetas del catálogo.
-const catalogPhotos={
-  0:['IMG_0046.jpeg','IMG_0047.jpeg','IMG_0048.jpeg','IMG_0049.jpeg','IMG_0051.jpeg','IMG_0052.jpeg'],
-  1:['IMG_0053.jpeg','IMG_0054.jpeg','IMG_0055.jpeg','IMG_0056.jpeg','IMG_0057.jpeg'],
-  2:['IMG_0058.jpeg','IMG_0059.jpeg','IMG_0060.jpeg','IMG_0061.jpeg','IMG_0062.jpeg'],
-  3:['IMG_0063.jpeg','IMG_0064.jpeg','IMG_0065.jpeg','IMG_0066.jpeg','IMG_0067.jpeg'],
-  4:['IMG_0068.jpeg','IMG_0069.jpeg','IMG_0070.jpeg','IMG_0071.jpeg','IMG_0072.jpeg'],
-  5:['IMG_0073.jpeg','IMG_0074.jpeg','IMG_0075.jpeg','IMG_0076.jpeg','IMG_0077.jpeg','IMG_0078.jpeg'],
-  6:['IMG_0079.jpeg','IMG_0080.jpeg','IMG_0081.jpeg','IMG_0082.jpeg','IMG_0083.jpeg'],
-  7:['IMG_0084.jpeg','IMG_0085.jpeg','IMG_0086.jpeg','IMG_0087.jpeg','IMG_0088.jpeg'],
-  8:['IMG_0089.jpeg','IMG_0090.jpeg','IMG_0091.jpeg','IMG_0092.jpeg','IMG_0093.jpeg'],
-  9:['IMG_0094.jpeg','IMG_0095.jpeg','IMG_0096.jpeg','IMG_0097.jpeg','IMG_0098.jpeg'],
-  10:['IMG_0099.jpeg','IMG_0100.jpeg','IMG_0101.jpeg','IMG_0102.jpeg','IMG_0103.jpeg'],
-  11:['IMG_0104.jpeg','IMG_0105.jpeg','IMG_0106.jpeg','IMG_0107.jpeg','IMG_0108.jpeg','IMG_0109.jpeg'],
-  12:['IMG_0110.jpeg','IMG_0111.jpeg','IMG_0112.jpeg','IMG_0113.jpeg','IMG_0114.jpeg'],
-  13:['IMG_0115.jpeg','IMG_0116.jpeg','IMG_0117.jpeg','IMG_0118.jpeg','IMG_0119.jpeg'],
-  14:['IMG_0120.jpeg','IMG_0121.jpeg','IMG_0122.jpeg','IMG_0123.jpeg','IMG_0124.jpeg','IMG_0125.jpeg'],
-  15:['IMG_0126.jpeg','IMG_0127.jpeg','IMG_0128.jpeg','IMG_0129.jpeg','IMG_0130.jpeg','IMG_0131.jpeg'],
-  16:['IMG_0132.jpeg','IMG_0133.jpeg','IMG_0134.jpeg','IMG_0135.jpeg','IMG_0136.jpeg','IMG_0137.jpeg'],
-  17:['IMG_0138.jpeg','IMG_0139.jpeg','IMG_0140.jpeg','IMG_0141.jpeg','IMG_0142.jpeg'],
-  18:['IMG_0143.jpeg','IMG_0144.jpeg','IMG_0145.jpeg','IMG_0146.jpeg','IMG_0147.jpeg'],
-  19:['IMG_0148.jpeg','IMG_0149.jpeg','IMG_0150.jpeg','IMG_0151.jpeg'],
-  20:['IMG_0153.jpeg','IMG_0154.jpeg','IMG_0155.jpeg','IMG_0156.jpeg','IMG_0157.jpeg','IMG_0158.jpeg'],
-  21:['IMG_0159.jpeg','IMG_0160.jpeg','IMG_0161.jpeg','IMG_0162.jpeg','IMG_0163.jpeg','IMG_0164.jpeg'],
-  22:['IMG_0165.jpeg','IMG_0166.jpeg','IMG_0167.jpeg','IMG_0168.jpeg','IMG_0169.jpeg'],
-  23:['IMG_0170.jpeg','IMG_0171.jpeg','IMG_0172.jpeg','IMG_0173.jpeg','IMG_0174.jpeg'],
-  24:['IMG_0175.jpeg','IMG_0176.jpeg','IMG_0177.jpeg','IMG_0178.jpeg','IMG_0179.jpeg','IMG_0180.jpeg'],
-  25:['IMG_0181.jpeg','IMG_0182.jpeg','IMG_0183.jpeg','IMG_0184.jpeg','IMG_0185.jpeg'],
-  26:['IMG_0186.jpeg','IMG_0187.jpeg','IMG_0188.jpeg','IMG_0189.jpeg','IMG_0190.jpeg'],
-  27:['IMG_0191.jpeg','IMG_0192.jpeg','IMG_0193.jpeg','IMG_0194.jpeg','IMG_0195.jpeg'],
-  28:['IMG_0196.jpeg','IMG_0197.jpeg','IMG_0198.jpeg','IMG_0199.jpeg','IMG_0200.jpeg'],
-  29:['IMG_0201.jpeg','IMG_0202.jpeg','IMG_0203.jpeg','IMG_0204.jpeg','IMG_0205.jpeg'],
-  30:['IMG_0206.jpeg','IMG_0207.jpeg','IMG_0208.jpeg','IMG_0209.jpeg','IMG_0210.jpeg'],
-  31:['IMG_0211.jpeg','IMG_0212.jpeg','IMG_0213.jpeg','IMG_0214.jpeg','IMG_0215.jpeg'],
-  32:['IMG_0216.jpeg','IMG_0217.jpeg','IMG_0218.jpeg','IMG_0219.jpeg','IMG_0220.jpeg'],
-  33:['IMG_0221.jpeg','IMG_0222.jpeg','IMG_0223.jpeg','IMG_0224.jpeg','IMG_0225.jpeg'],
-  34:['IMG_0226.jpeg','IMG_0227.jpeg','IMG_0228.jpeg','IMG_0229.jpeg','IMG_0230.jpeg'],
-  35:['IMG_0231.jpeg','IMG_0232.jpeg','IMG_0233.jpeg','IMG_0234.jpeg','IMG_0235.jpeg','IMG_0236.jpeg'],
-  36:['IMG_0237.jpeg','IMG_0238.jpeg','IMG_0239.jpeg','IMG_0240.jpeg','IMG_0241.jpeg'],
-  37:['IMG_0242.jpeg','IMG_0243.jpeg','IMG_0244.jpeg','IMG_0245.jpeg','IMG_0246.jpeg','IMG_0247.jpeg'],
-  38:['IMG_0248.jpeg','IMG_0249.jpeg','IMG_0250.jpeg','IMG_0251.jpeg','IMG_0252.jpeg'],
-  39:['IMG_0253.jpeg','IMG_0254.jpeg','IMG_0255.jpeg','IMG_0256.jpeg','IMG_0257.jpeg','IMG_0258.jpeg'],
-  40:['IMG_0259.jpeg','IMG_0260.jpeg','IMG_0261.jpeg','IMG_0262.jpeg','IMG_0263.jpeg','IMG_0264.jpeg'],
-  41:['IMG_0265.jpeg','IMG_0266.jpeg','IMG_0267.jpeg','IMG_0268.jpeg','IMG_0269.jpeg'],
-  42:['IMG_0270.jpeg','IMG_0272.jpeg','IMG_0273.jpeg','IMG_0274.jpeg','IMG_0275.jpeg'],
-  43:['IMG_0276.jpeg','IMG_0277.jpeg','IMG_0278.jpeg','IMG_0279.jpeg','IMG_0280.jpeg'],
-  44:['IMG_0281.jpeg','IMG_0282.jpeg','IMG_0283.jpeg','IMG_0284.jpeg','IMG_0285.jpeg','IMG_0286.jpeg']
-};
-const catalogPhotoPath=photo=>{
-  const number=Number((photo.match(/IMG_(\d{4})/)||[])[1]);
-  const group=number<=83?'A':number<=119?'B':number<=158?'C':number<=195?'D':number<=230?'E':number<=269?'F':'G';
-  return `galleries/Grupo ${group}/${photo}`;
-};
-Object.entries(catalogPhotos).forEach(([index,photos])=>{
-  inventory[Number(index)].image=catalogPhotoPath(photos[0]);
-});
 if(typeof sourceLinkPhotos!=='undefined'){
   Object.entries(sourceLinkPhotos).forEach(([index,photos])=>{
     if(photos.length)inventory[Number(index)].image=photos[0];
@@ -194,9 +142,7 @@ if(grid){
     const isEn = t && t.code === 'EN';
     const countSuffix = t ? t.catalog.countSuffix : 'MODELOS';
     const emptyMsg = t ? t.catalog.emptySearch : 'No encontramos modelos con esa búsqueda. Prueba con Jordan, Nike, Air Max o una talla.';
-    const origPriceText = isEn ? 'Original price' : 'Precio original';
     const colorsText = count => isEn ? `${count} colors` : `${count} colores`;
-    const shippingBadgeText = isEn ? 'Free Shipping · New' : 'Envío Gratis · Nuevo';
 
     if(count) {
       count.innerHTML = `<span class="catalog-count-dot"></span> ${items.length} ${countSuffix}`;
@@ -206,13 +152,13 @@ if(grid){
       ? [...items].sort((a, b) => window.STREETWAR_3D_DEMO.getSortRank(inventory.indexOf(a)) - window.STREETWAR_3D_DEMO.getSortRank(inventory.indexOf(b)))
       : items;
 
-    grid.innerHTML=orderedItems.length?orderedItems.map((p,i)=>{
+    grid.innerHTML=orderedItems.length?orderedItems.map(p=>{
       const originalPrice = p.price ? Math.round(p.price * 1.35) : null;
       const formattedCurrent = money(p.price);
       const formattedOriginal = originalPrice ? money(originalPrice) : '';
       const pIndex = inventory.indexOf(p);
       const sourcePhotos = typeof sourceLinkPhotos!=='undefined' ? sourceLinkPhotos[pIndex] : null;
-      const photos = (sourcePhotos || catalogPhotos[pIndex]?.map(catalogPhotoPath) || [p.image]).slice(0, 5);
+      const photos = (sourcePhotos || [p.image]).filter(Boolean).slice(0, 5);
 
       return `
         <article class="product" data-category="${p.category}" data-product-index="${pIndex}">
@@ -299,26 +245,21 @@ if(grid){
       });
     });
 
-    // Eventos para corazones
-    document.querySelectorAll('.heart').forEach(btn => {
-      btn.addEventListener('click', e => {
-        e.preventDefault();
-        e.stopPropagation();
-        const svg = btn.querySelector('svg');
-        const isLiked = btn.classList.toggle('liked');
-        if (svg) {
-          svg.setAttribute('fill', isLiked ? 'currentColor' : 'none');
-        }
-        const toast = document.querySelector('.toast');
-        if (toast) {
-          toast.classList.add('show');
-          setTimeout(() => toast.classList.remove('show'), 1800);
-        }
-      });
-    });
-
-    if (window.STREETWAR_3D_DEMO) {
-      window.STREETWAR_3D_DEMO.initTiltCards(grid);
+  };
+  const BRAND_LABELS = {
+    'brand-jordan': 'JORDAN',
+    'brand-nike': 'NIKE',
+    'brand-air': 'NIKE AIR',
+    'brand-airforce': 'AIR FORCE 1',
+    'brand-airjordan': 'AIR JORDAN'
+  };
+  const updateSelectionLabel = t => {
+    const selection = document.querySelector('.catalog-selection');
+    if (!selection) return;
+    if (t && t.filters[currentActiveFilter]) {
+      selection.textContent = t.filters[currentActiveFilter];
+    } else if (BRAND_LABELS[currentActiveFilter]) {
+      selection.textContent = BRAND_LABELS[currentActiveFilter];
     }
   };
   const normalized=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -358,14 +299,6 @@ if(grid){
     const intro = document.querySelector('.collection-intro');
     if(intro) intro.textContent = t.catalog.intro;
 
-    const brandLabels = {
-      'brand-jordan': 'JORDAN',
-      'brand-nike': 'NIKE',
-      'brand-air': 'NIKE AIR',
-      'brand-airforce': 'AIR FORCE 1',
-      'brand-airjordan': 'AIR JORDAN'
-    };
-
     const filterBtnLabels = {
       all: t.filters.all,
       exclusive: t.filters.exclusive,
@@ -392,70 +325,49 @@ if(grid){
     const brandsAll = document.querySelector('[data-i18n-brands-all]');
     if (brandsAll) brandsAll.textContent = t.code === 'EN' ? 'ALL' : 'TODOS';
 
-    const selection=document.querySelector('.catalog-selection');
-    if(selection) {
-      if (t.filters[currentActiveFilter]) {
-        selection.textContent = t.filters[currentActiveFilter];
-      } else if (brandLabels[currentActiveFilter]) {
-        selection.textContent = brandLabels[currentActiveFilter];
-      }
-    }
-    render(filterProducts(currentActiveFilter));
+    updateSelectionLabel(t);
+    applyAllFilters();
   };
 
   // Sincronización entre botones de secciones y tarjetas de marcas
-  const syncFilterSelection = (filterVal, clickedEl) => {
+  const syncFilterSelection = (filterVal, shouldRender = true) => {
     currentActiveFilter = filterVal;
     document.querySelectorAll('[data-filter]').forEach(el => el.classList.remove('active'));
     document.querySelectorAll(`[data-filter="${filterVal}"]`).forEach(el => el.classList.add('active'));
 
-    const brandLabels = {
-      'brand-jordan': 'JORDAN',
-      'brand-nike': 'NIKE',
-      'brand-air': 'NIKE AIR',
-      'brand-airforce': 'AIR FORCE 1',
-      'brand-airjordan': 'AIR JORDAN'
-    };
-
     const t = (window.RITMO_I18N && window.RITMO_I18N.getT()) || null;
-    const selection = document.querySelector('.catalog-selection');
-    if (selection) {
-      if (t && t.filters[currentActiveFilter]) {
-        selection.textContent = t.filters[currentActiveFilter];
-      } else if (brandLabels[currentActiveFilter]) {
-        selection.textContent = brandLabels[currentActiveFilter];
-      }
-    }
-    render(filterProducts(currentActiveFilter));
+    updateSelectionLabel(t);
+    if (shouldRender) render(filterProducts(currentActiveFilter));
   };
 
   document.querySelectorAll('[data-filter]').forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
-      syncFilterSelection(btn.dataset.filter, btn);
+      syncFilterSelection(btn.dataset.filter, false);
+      updateClearIndicators();
+      applyAllFilters();
     });
   });
 
   // ── Función reutilizable para colapsar un widget ──
+  // Por defecto TODAS las franjas (MARCAS, GRUPOS, CATEGORÍAS y SECCIONES)
+  // arrancan cerradas en cualquier tamaño de pantalla; el usuario las abre con un clic.
   const initCollapseWidget = (widget) => {
     if (!widget) return;
     const header = widget.querySelector('.brand-filter-header');
     const expandBtn = widget.querySelector('.brand-expand-btn');
 
-    const preferCollapsed = () => window.matchMedia('(min-width: 641px)').matches;
-    if (preferCollapsed()) {
-      widget.classList.add('is-collapsed');
-      const toggleText = widget.querySelector('[data-i18n-brands-toggle]');
-      if (toggleText) toggleText.textContent = 'VER MÁS';
-      const chevronEl = widget.querySelector('.brand-header-chevron');
-      if (chevronEl) chevronEl.textContent = '▼';
-      if (expandBtn) {
-        const chevronBtn = expandBtn.querySelector('span:last-child');
-        if (chevronBtn) chevronBtn.textContent = '▼';
-        const labelSpan = expandBtn.querySelector('span:first-child');
-        if (labelSpan && !labelSpan.hasAttribute('data-i18n-brands-toggle')) {
-          labelSpan.textContent = 'VER MÁS';
-        }
+    widget.classList.add('is-collapsed');
+    const toggleText = widget.querySelector('[data-i18n-brands-toggle]');
+    if (toggleText) toggleText.textContent = 'VER MÁS';
+    const chevronEl = widget.querySelector('.brand-header-chevron');
+    if (chevronEl) chevronEl.textContent = '▼';
+    if (expandBtn) {
+      const chevronBtn = expandBtn.querySelector('span:last-child');
+      if (chevronBtn) chevronBtn.textContent = '▼';
+      const labelSpan = expandBtn.querySelector('span:first-child');
+      if (labelSpan && !labelSpan.hasAttribute('data-i18n-brands-toggle')) {
+        labelSpan.textContent = 'VER MÁS';
       }
     }
 
@@ -569,14 +481,6 @@ if(grid){
     });
   }
 
-  // Cuando cambia el filtro principal, respetar grupo/categoría activos
-  document.querySelectorAll('[data-filter]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      updateClearIndicators();
-      setTimeout(applyAllFilters, 0);
-    });
-  });
-
   // ── Widget SECCIONES: colapso + radar + activación de .sec-item ──
   const secWidget = document.getElementById('sec-filter-widget');
   if (secWidget) {
@@ -586,9 +490,9 @@ if(grid){
         const filterVal = btn.dataset.filter;
         secWidget.querySelectorAll('.sec-item').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-        syncFilterSelection(filterVal, btn);
+        syncFilterSelection(filterVal, false);
         updateClearIndicators();
-        setTimeout(applyAllFilters, 0);
+        applyAllFilters();
       });
     });
   }
@@ -619,7 +523,7 @@ if(grid){
 
       if (type === 'brand') {
         if (currentActiveFilter.startsWith('brand-')) {
-          syncFilterSelection('all');
+          syncFilterSelection('all', false);
         }
         const brandWidgetEl = document.getElementById('brand-filter-widget');
         if (brandWidgetEl) {
@@ -643,7 +547,7 @@ if(grid){
         }
       } else if (type === 'sec') {
         if (!currentActiveFilter.startsWith('brand-')) {
-          syncFilterSelection('all');
+          syncFilterSelection('all', false);
         }
         if (secWidget) {
           secWidget.querySelectorAll('.sec-item').forEach(b => b.classList.remove('active'));

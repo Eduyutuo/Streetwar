@@ -29,7 +29,7 @@ function renderHeaderAndFooter(){
     promoBar: 'CATÁLOGO DE ZAPATILLAS ACTUALIZADO ✦ JORDAN Y NIKE',
     searchPlaceholder: 'BUSCAR EN EL CATÁLOGO',
     nav: { novedades: 'NOVEDADES', hombre: 'HOMBRE', mujer: 'MUJER', ninos: 'NIÑOS', marcas: 'MARCAS', ofertas: 'OFERTAS', lanzamientos: 'LANZAMIENTOS', editorial: 'EDITORIAL', tiendas: '⌖ TIENDAS' },
-    footer: { store: 'TIENDA', help: 'AYUDA', shipping: 'Envíos y devoluciones', contact: 'Contacto', stores: 'Tiendas', copy: '© 2026 LIL DAVID / RITMO — DEMO CONCEPT' },
+    footer: { store: 'TIENDA', help: 'AYUDA', shipping: 'Envíos y devoluciones', contact: 'Contacto', stores: 'Tiendas', description: 'Catálogo digital de sneakers y streetwear: Jordan, Nike y las siluetas más buscadas, con atención directa por WhatsApp y envíos a Perú y Estados Unidos.', copy: '© 2026 LIL DAVID / RITMO — DEMO CONCEPT' },
     catalog: { toast: 'AÑADIDO A TU LISTA ✓' }
   };
   const currentLang = (window.RITMO_I18N && window.RITMO_I18N.getLang()) || 'es';
@@ -63,7 +63,10 @@ function renderHeaderAndFooter(){
   if(siteFooter){
     siteFooter.innerHTML=`
       <footer class="footer">
-        <a class="footer-logo" href="index.html" aria-label="Lil David, inicio"><img src="assets/logo.png?v=20261206" alt="Lil David"></a>
+        <div class="footer-brand">
+          <a class="footer-logo" href="index.html" aria-label="Lil David, inicio"><img src="assets/logo.png?v=20261206" alt="Lil David"></a>
+          <p class="footer-description">${t.footer.description}</p>
+        </div>
         <div>
           <h3>${t.footer.store}</h3>
           <a href="novedades.html">${t.nav.novedades}</a>
@@ -111,7 +114,7 @@ if(!document.querySelector('link[href*="i18n.css"]')){
   const i18nCss=document.createElement('link');i18nCss.rel='stylesheet';i18nCss.href='css/i18n.css?v=20261117-left';document.head.append(i18nCss);
 }
 if(!document.querySelector('link[href*="card-style.css"]')){
-  const cardCss=document.createElement('link');cardCss.rel='stylesheet';cardCss.href='css/card-style.css?v=20261117-static';document.head.append(cardCss);
+  const cardCss=document.createElement('link');cardCss.rel='stylesheet';cardCss.href='css/card-style.css?v=20261207-footer';document.head.append(cardCss);
 }
 if(!document.querySelector('link[href*="brand-filter.css"]')){
   const brandCss=document.createElement('link');brandCss.rel='stylesheet';brandCss.href='css/brand-filter.css?v=20261117';document.head.append(brandCss);

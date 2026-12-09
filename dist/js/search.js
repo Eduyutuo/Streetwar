@@ -29,8 +29,7 @@
   const normalize=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const escapeHtml=value=>String(value).replace(/[&<>"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[char]));
 
-  const init=()=>{
-    if(typeof inventory==='undefined'){setTimeout(init,40);return}
+  const attachSearchForms=()=>{
     document.querySelectorAll('form[role="search"]').forEach(form=>{
       if(form.dataset.liveSearch)return;
       form.dataset.liveSearch='ready';
@@ -58,33 +57,39 @@
       input.addEventListener('keydown',event=>{if(event.key==='Escape'){close();input.blur()}});
       document.addEventListener('click',event=>{if(!form.contains(event.target))close()});
     });
+  };
 
-    const updateRadar = () => {
-      let radar = document.querySelector('.whatsapp-radar');
-      const t = getT();
+  const renderRadarMenu=(radar,t)=>{
+    const menu=radar.querySelector('.whatsapp-radar-menu');
+    if(!menu)return;
+    menu.innerHTML=`<b>${t.whatsapp.support}</b>${WHATSAPP_CONTACTS.map((contact,i)=>`<button type="button" data-whatsapp-number="${contact.number}"><strong>${i===0?t.whatsapp.usaLabel:t.whatsapp.peLabel}</strong><small>${contact.display}</small></button>`).join('')}`;
+    menu.querySelectorAll('[data-whatsapp-number]').forEach(button=>button.addEventListener('click',()=>openContact(button.dataset.whatsappNumber,radar.dataset.message)));
+  };
+
+  const init=()=>{
+    if(typeof inventory==='undefined'){setTimeout(init,40);return}
+    attachSearchForms();
+
+    const updateRadar=()=>{
+      let radar=document.querySelector('.whatsapp-radar');
+      const t=getT();
       if(!radar){
         radar=document.createElement('div');
         radar.className='whatsapp-radar';
         radar.dataset.message=t.whatsapp.defaultMsg;
-        radar.innerHTML=`<div class="whatsapp-radar-menu" aria-label="Contactos de WhatsApp"><b>${t.whatsapp.support}</b>${WHATSAPP_CONTACTS.map((contact, i)=>`<button type="button" data-whatsapp-number="${contact.number}"><strong>${i === 0 ? t.whatsapp.usaLabel : t.whatsapp.peLabel}</strong><small>${contact.display}</small></button>`).join('')}</div><button class="whatsapp-radar-toggle" type="button" aria-label="Elegir contacto de WhatsApp" aria-expanded="false"><img src="assets/icono-whastapp.png" alt=""><span>WHATSAPP</span></button>`;
+        radar.innerHTML=`<div class="whatsapp-radar-menu" aria-label="Contactos de WhatsApp"></div><button class="whatsapp-radar-toggle" type="button" aria-label="Elegir contacto de WhatsApp" aria-expanded="false"><img src="assets/icono-whastapp.png" alt=""><span>WHATSAPP</span></button>`;
         radar.querySelector('.whatsapp-radar-toggle').addEventListener('click',()=>{
           const open=radar.classList.toggle('is-open');
           radar.querySelector('.whatsapp-radar-toggle').setAttribute('aria-expanded',String(open));
         });
-        radar.querySelectorAll('[data-whatsapp-number]').forEach(button=>button.addEventListener('click',()=>openContact(button.dataset.whatsappNumber,radar.dataset.message)));
         document.addEventListener('click',event=>{if(!radar.contains(event.target)){radar.classList.remove('is-open');radar.querySelector('.whatsapp-radar-toggle').setAttribute('aria-expanded','false')}});
         document.body.append(radar);
-      } else {
-        const menu = radar.querySelector('.whatsapp-radar-menu');
-        if(menu){
-          menu.innerHTML=`<b>${t.whatsapp.support}</b>${WHATSAPP_CONTACTS.map((contact, i)=>`<button type="button" data-whatsapp-number="${contact.number}"><strong>${i === 0 ? t.whatsapp.usaLabel : t.whatsapp.peLabel}</strong><small>${contact.display}</small></button>`).join('')}`;
-          menu.querySelectorAll('[data-whatsapp-number]').forEach(button=>button.addEventListener('click',()=>openContact(button.dataset.whatsappNumber,radar.dataset.message)));
-        }
       }
+      renderRadarMenu(radar,t);
     };
 
     updateRadar();
-    window.addEventListener('languagechange', updateRadar);
+    window.addEventListener('languagechange',()=>{attachSearchForms();updateRadar();});
     window.addEventListener('open-whatsapp-picker',event=>openPicker(event.detail?.message));
   };
   init();

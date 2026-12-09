@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="css/catalog.css?v=20261111-collections" />
     <link rel="stylesheet" href="css/collections.css?v=20261111-collections" />
     <link rel="stylesheet" href="css/brand-filter.css?v=20261117" />
-    <link rel="stylesheet" href="css/card-style.css?v=20261117-static" />
+    <link rel="stylesheet" href="css/card-style.css?v=20261207-footer" />
   </head>
   <body>
     <div id="site-header"></div>
@@ -23,7 +23,7 @@
         <div class="catalog-layout">
           <aside class="catalog-sidebar" aria-label="Secciones del catálogo">
             <!-- Widget de filtro por marcas estilo interactivo -->
-            <div class="brand-filter-widget" id="brand-filter-widget">
+            <div class="brand-filter-widget is-collapsed" id="brand-filter-widget">
               <div class="brand-filter-header" title="Alternar panel de marcas">
                 <h3 data-i18n-brands-title>MARCAS</h3>
                 <span class="brand-total-pill"
@@ -105,15 +105,15 @@
                 </div>
                 <div class="brand-filter-footer">
                   <button type="button" class="brand-expand-btn">
-                    <span data-i18n-brands-toggle>VER MENOS</span>
-                    <span>▲</span>
+                    <span data-i18n-brands-toggle>VER MÁS</span>
+                    <span>▼</span>
                   </button>
                 </div>
               </div>
             </div>
 
             <!-- Widget GRUPOS A–G -->
-            <div class="brand-filter-widget" id="group-filter-widget">
+            <div class="brand-filter-widget is-collapsed" id="group-filter-widget">
               <div class="brand-filter-header" title="Alternar panel de grupos">
                 <h3>GRUPOS</h3>
                 <span class="brand-total-pill"
@@ -163,7 +163,7 @@
             </div>
 
             <!-- Widget CATEGORÍAS / SILUETAS -->
-            <div class="brand-filter-widget" id="cat-filter-widget">
+            <div class="brand-filter-widget is-collapsed" id="cat-filter-widget">
               <div class="brand-filter-header" title="Alternar panel de categorías">
                 <h3>CATEGORÍAS</h3>
                 <span class="brand-total-pill"
@@ -198,15 +198,15 @@
                 </div>
                 <div class="brand-filter-footer">
                   <button type="button" class="brand-expand-btn cat-expand-btn">
-                    <span>VER MENOS</span>
-                    <span>▲</span>
+                    <span>VER MÁS</span>
+                    <span>▼</span>
                   </button>
                 </div>
               </div>
             </div>
 
             <!-- Widget SECCIONES -->
-            <div class="brand-filter-widget" id="sec-filter-widget">
+            <div class="brand-filter-widget is-collapsed" id="sec-filter-widget">
               <div class="brand-filter-header" title="Alternar panel de secciones">
                 <h3>SECCIONES</h3>
                 <span class="brand-total-pill"
@@ -273,9 +273,9 @@
       </section>
     </main>
     <div id="site-footer"></div>
-    <script src="js/i18n.js?v=20261117"></script>
-    <script src="js/catalog.js?v=20261117"></script>
+    <script src="js/i18n.js?v=20261207-footer"></script>
+    <script src="js/catalog.js?v=20261207-footer"></script>
     <script src="js/source-link-photos.js?v=20261125-output-catalog"></script>
-    <script src="js/products.js?v=20261126-all3d"></script>
+    <script src="js/products.js?v=20261207-collapsed"></script>
   </body>
 </html>

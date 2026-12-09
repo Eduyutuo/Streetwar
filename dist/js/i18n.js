@@ -93,6 +93,7 @@
         shipping: 'Envíos y devoluciones',
         contact: 'Contacto',
         stores: 'Tiendas',
+        description: 'Catálogo digital de sneakers y streetwear: Jordan, Nike y las siluetas más buscadas, con atención directa por WhatsApp y envíos a Perú y Estados Unidos.',
         copy: '© 2026 LIL DAVID / RITMO — CONCEPTO DE DEMOSTRACIÓN'
       },
       whatsapp: {
@@ -194,6 +195,7 @@
         shipping: 'Shipping & Returns',
         contact: 'Contact',
         stores: 'Stores',
+        description: 'Digital sneaker and streetwear catalog: Jordan, Nike and the most sought-after silhouettes, with direct WhatsApp support and shipping to Peru and the United States.',
         copy: '© 2026 LIL DAVID / RITMO — DEMO CONCEPT'
       },
       whatsapp: {

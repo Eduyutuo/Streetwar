@@ -66,7 +66,10 @@ const inventory=[
 {group:'J',category:'Nike Air Force 1',name:'Nike Air Force 1 Low ’07 Premium “Black Patent”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/IX4857-001/01-lateral.webp',sku:'IX4857-001',source:'https://stockx.com/nike-air-force-1-low-07-premium-black-patent',note:''},
 {group:'J',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low “Grey Cement”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/580603-006/01-lateral.webp',sku:'580603-006',source:'https://stockx.com/air-jordan-son-of-mars-low-grey-cement',note:''},
 {group:'J',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low “Black Cement”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/IR0519-006/01-lateral.webp',sku:'IR0519-006',source:'https://stockx.com/jordan-son-of-mars-low-black-cement',note:''},
-{group:'J',category:'Jordan Retro 3',name:'Air Jordan 3 Retro TEX “Lola Bunny”',sizes:'CONSULTAR',price:null,audience:'Mujer',image:'productos/IZ1694-600/01-lateral.webp',sku:'IZ1694-600',source:'https://stockx.com/air-jordan-3-retro-tex-starfish-womens',note:''}
+{group:'J',category:'Jordan Retro 3',name:'Air Jordan 3 Retro TEX “Lola Bunny”',sizes:'CONSULTAR',price:null,audience:'Mujer',image:'productos/IZ1694-600/01-lateral.webp',sku:'IZ1694-600',source:'https://stockx.com/air-jordan-3-retro-tex-starfish-womens',note:''},
+{group:'J',category:'Nike Mind',name:'Nike Mind 001 “Black Chrome”',sizes:'36–43',price:null,audience:'Hombre',image:'productos/HQ4307-001/01-lateral.webp',sku:'HQ4307-001',source:'https://stockx.com/nike-mind-001-slide-black-chrome',note:''},
+{group:'J',category:'Nike Mind',name:'Nike Mind 001 “Light Smoke Grey”',sizes:'36–43',price:null,audience:'Hombre',image:'productos/HQ4307-003/01-lateral.webp',sku:'HQ4307-003',source:'https://stockx.com/nike-mind-001-slide-light-smoke-grey',note:''},
+{group:'K',category:'Nike Mind',name:'Nike Mind 001 “Black Chrome” Womens',sizes:'36–43',price:null,audience:'Mujer',image:'productos/HQ4309-001/01-lateral.webp',sku:'HQ4309-001',source:'https://stockx.com/nike-mind-001-slide-black-chrome-womens',note:''}
 ];
 // Códigos, enlaces y observaciones tomados exclusivamente de SNKRS (1).xlsx.
 const spreadsheetMetadata=[

@@ -63,7 +63,7 @@ const inventory=[
 {group:'I',category:'Jordan Retro 3',name:'Air Jordan 3 Retro “True Blue”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/IF4396-104/01-lateral.webp',sku:'IF4396-104',source:'https://stockx.com/air-jordan-3-retro-true-blue-2026',note:''},
 {group:'I',category:'Jordan Retro 3',name:'Air Jordan 3 Retro “True Blue” GS',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/DM0967-104/01-lateral.webp',sku:'DM0967-104',source:'https://stockx.com/air-jordan-3-retro-true-blue-2026-gs',note:''},
 {group:'J',category:'Jordan Retro 4',name:'Air Jordan 4 Retro OG “Bred”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/IX8180-001/01-lateral.webp',sku:'IX8180-001',source:'https://stockx.com/air-jordan-4-retro-og-bred-2026',note:''},
-{group:'J',category:'Nike Air Force 1',name:'Nike Air Force 1 Low ’07 Premium “Black Patent”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/IX4857-001/01-lateral.webp',sku:'IX4857-001',source:'https://stockx.com/nike-air-force-1-low-07-premium-black-patent',note:''},
+{group:'J',category:'Nike Air Force 1',name:'Nike Air Force 1 Low ’07 Premium “Black Patent”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/IX8180-001/01-lateral.webp',sku:'IX4857-001',source:'https://stockx.com/nike-air-force-1-low-07-premium-black-patent',note:''},
 {group:'J',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low “Grey Cement”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/580603-006/01-lateral.webp',sku:'580603-006',source:'https://stockx.com/air-jordan-son-of-mars-low-grey-cement',note:''},
 {group:'J',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low “Black Cement”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/IR0519-006/01-lateral.webp',sku:'IR0519-006',source:'https://stockx.com/jordan-son-of-mars-low-black-cement',note:''},
 {group:'J',category:'Jordan Retro 3',name:'Air Jordan 3 Retro TEX “Lola Bunny”',sizes:'CONSULTAR',price:null,audience:'Mujer',image:'productos/IZ1694-600/01-lateral.webp',sku:'IZ1694-600',source:'https://stockx.com/air-jordan-3-retro-tex-starfish-womens',note:''},
@@ -110,11 +110,7 @@ const spreadsheetMetadata=[
   ['CW2626-008','https://www.footlocker.com/product/~/W2626008.html','Poner fondo blanco.']
 ];
 spreadsheetMetadata.forEach(([sku,source,note],index)=>Object.assign(inventory[index],{sku,source,note}));
-if(typeof sourceLinkPhotos!=='undefined'){
-  Object.entries(sourceLinkPhotos).forEach(([index,photos])=>{
-    if(photos.length)inventory[Number(index)].image=photos[0];
-  });
-}
+inventory.forEach((item,index)=>{item.image=`360/id-${index}/img01.jpg`;});
 const exclusiveProducts=new Set([
   'Air Jordan 9 Retro OG “Space Jam”',
   'Air Jordan 4 x J Balvin “Amazonas”',
@@ -169,8 +165,7 @@ if(grid){
       const formattedCurrent = money(p.price);
       const formattedOriginal = originalPrice ? money(originalPrice) : '';
       const pIndex = inventory.indexOf(p);
-      const sourcePhotos = typeof sourceLinkPhotos!=='undefined' ? sourceLinkPhotos[pIndex] : null;
-      const photos = (sourcePhotos || [p.image]).filter(Boolean).slice(0, 5);
+      const photos = [p.image].filter(Boolean);
 
       return `
         <article class="product" data-category="${p.category}" data-product-index="${pIndex}">

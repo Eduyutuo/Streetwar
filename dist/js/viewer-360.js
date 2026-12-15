@@ -77,7 +77,7 @@
     const total = cfg.frames;
     const urls = Array.from({ length: total }, (_, i) => {
       const n = String(i + 1).padStart(2, '0');
-      return `${cfg.folder}/img${n}.jpg`;
+      return `${cfg.folder}/img${n}.jpg?v=20261215-v6`;
     });
 
     // Precarga en segundo plano

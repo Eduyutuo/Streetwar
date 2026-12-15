@@ -177,7 +177,7 @@ if(grid){
               ${window.STREETWAR_3D_DEMO ? window.STREETWAR_3D_DEMO.getCardBadge(pIndex) : ''}
             </div>
             <a href="${detailUrl(p)}" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
-              <img class="main-card-img" src="assets/${photos[0]}?v=20261125-output-catalog" alt="${p.name}" loading="lazy">
+              <img class="main-card-img" src="assets/${photos[0]}?v=20261215-v4" alt="${p.name}" loading="lazy">
             </a>
           </div>
 

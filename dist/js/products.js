@@ -177,7 +177,7 @@ if(grid){
               ${window.STREETWAR_3D_DEMO ? window.STREETWAR_3D_DEMO.getCardBadge(pIndex) : ''}
             </div>
             <a href="${detailUrl(p)}" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
-              <img class="main-card-img" src="assets/${photos[0]}?v=20261215-v4" alt="${p.name}" loading="lazy">
+              <img class="main-card-img" src="assets/${photos[0]}?v=20261216" alt="${p.name}" loading="lazy">
             </a>
           </div>
 
@@ -403,8 +403,7 @@ if(grid){
   // Inicializar todos los widgets de filtro con colapso + radar
   document.querySelectorAll('.brand-filter-widget').forEach(w => initCollapseWidget(w));
 
-  // ── Filtros de GRUPO (A–G) ──
-  let activeGroupFilter = 'all';
+  // ── Filtros de CATEGORÍA y ORDEN ──
   let activeCatFilter = 'all';
   let activeSort = 'featured';
 
@@ -436,9 +435,6 @@ if(grid){
 
   const applyAllFilters = () => {
     let result = filterProducts(currentActiveFilter);
-    if (activeGroupFilter !== 'all') {
-      result = result.filter(p => p.group === activeGroupFilter);
-    }
     if (activeCatFilter !== 'all') {
       if (activeCatFilter === 'Nike Basketball') {
         result = result.filter(p => p.category.startsWith('Nike Basketball'));
@@ -454,21 +450,6 @@ if(grid){
     sortSelect.addEventListener('change', (e) => {
       activeSort = e.target.value;
       applyAllFilters();
-    });
-  }
-
-  const groupWidget = document.getElementById('group-filter-widget');
-  if (groupWidget) {
-    groupWidget.querySelectorAll('[data-filter-group]').forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const val = btn.dataset.filterGroup;
-        activeGroupFilter = val;
-        groupWidget.querySelectorAll('[data-filter-group]').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        updateClearIndicators();
-        applyAllFilters();
-      });
     });
   }
 
@@ -507,17 +488,14 @@ if(grid){
   // ── Indicadores visuales de filtros activos en los enlaces LIMPIAR ──
   const updateClearIndicators = () => {
     const isBrandActive = currentActiveFilter.startsWith('brand-');
-    const isGroupActive = activeGroupFilter !== 'all';
     const isCatActive = activeCatFilter !== 'all';
     const isSecActive = !isBrandActive && currentActiveFilter !== 'all';
 
     const btnBrand = document.querySelector('.brand-clear-link[data-clear="brand"]');
-    const btnGroup = document.querySelector('.brand-clear-link[data-clear="group"]');
     const btnCat = document.querySelector('.brand-clear-link[data-clear="cat"]');
     const btnSec = document.querySelector('.brand-clear-link[data-clear="sec"]');
 
     if (btnBrand) btnBrand.classList.toggle('has-filter', isBrandActive);
-    if (btnGroup) btnGroup.classList.toggle('has-filter', isGroupActive);
     if (btnCat) btnCat.classList.toggle('has-filter', isCatActive);
     if (btnSec) btnSec.classList.toggle('has-filter', isSecActive);
   };
@@ -536,13 +514,6 @@ if(grid){
         if (brandWidgetEl) {
           brandWidgetEl.querySelectorAll('.brand-card-item').forEach(c => c.classList.remove('active'));
           const allBtn = brandWidgetEl.querySelector('.brand-pill-all');
-          if (allBtn) allBtn.classList.add('active');
-        }
-      } else if (type === 'group') {
-        activeGroupFilter = 'all';
-        if (groupWidget) {
-          groupWidget.querySelectorAll('[data-filter-group]').forEach(b => b.classList.remove('active'));
-          const allBtn = groupWidget.querySelector('[data-filter-group="all"]');
           if (allBtn) allBtn.classList.add('active');
         }
       } else if (type === 'cat') {

@@ -3,9 +3,7 @@ const pages=[
   ['hombre.html','hombre'],
   ['mujer.html','mujer'],
   ['ninos.html','ninos'],
-  ['marcas.html','marcas'],
   ['ofertas.html','ofertas'],
-  ['lanzamientos.html','lanzamientos'],
   ['editorial.html','editorial'],
   ['tiendas.html','tiendas']
 ];

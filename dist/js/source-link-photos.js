@@ -484,6 +484,11 @@ const sourceLinkPhotos = {
   ],
   "67": [
     "productos/IZ1694-600/01.png",
-    "productos/IZ1694-600/02.png"
+    "productos/IZ1694-600/02.png",
+    "productos/IZ1694-600/03.png",
+    "productos/IZ1694-600/04.png",
+    "productos/IZ1694-600/05.png",
+    "productos/IZ1694-600/06.png",
+    "productos/IZ1694-600/07.png"
   ]
 };

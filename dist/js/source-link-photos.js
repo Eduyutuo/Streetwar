@@ -81,14 +81,13 @@ const sourceLinkPhotos = {
     "productos/IR0519-101/08-outsole.webp"
   ],
   "8": [
-    "productos/IQ0205-100/01-lateral.webp",
-    "productos/IQ0205-100/02-medial.webp",
-    "productos/IQ0205-100/03-3-4-front.webp",
-    "productos/IQ0205-100/04-3-4-rear.webp",
-    "productos/IQ0205-100/05-front.webp",
-    "productos/IQ0205-100/06-rear.webp",
-    "productos/IQ0205-100/07-top-down.webp",
-    "productos/IQ0205-100/08-outsole.webp"
+    "productos/IQ0205-100/01.png",
+    "productos/IQ0205-100/02.png",
+    "productos/IQ0205-100/03.png",
+    "productos/IQ0205-100/04.png",
+    "productos/IQ0205-100/05.png",
+    "productos/IQ0205-100/06.png",
+    "productos/IQ0205-100/07.png"
   ],
   "9": [
     "productos/IR1968-133/01-lateral.webp",
@@ -181,14 +180,13 @@ const sourceLinkPhotos = {
     "productos/AQ9214-011/08-outsole.webp"
   ],
   "18": [
-    "productos/II1254-001/01-lateral.webp",
-    "productos/II1254-001/02-medial.webp",
-    "productos/II1254-001/03-3-4-front.webp",
-    "productos/II1254-001/04-3-4-rear.webp",
-    "productos/II1254-001/05-front.webp",
-    "productos/II1254-001/06-rear.webp",
-    "productos/II1254-001/07-top-down.webp",
-    "productos/II1254-001/08-outsole.webp"
+    "productos/II1254-001/01.png",
+    "productos/II1254-001/02.png",
+    "productos/II1254-001/03.png",
+    "productos/II1254-001/04.png",
+    "productos/II1254-001/05.png",
+    "productos/II1254-001/06.png",
+    "productos/II1254-001/07.png"
   ],
   "19": [
     "productos/II0599-600/01-lateral.webp",
@@ -211,14 +209,13 @@ const sourceLinkPhotos = {
     "productos/511417-136/08-outsole.webp"
   ],
   "21": [
-    "productos/323419-164/01-lateral.webp",
-    "productos/323419-164/02-medial.webp",
-    "productos/323419-164/03-3-4-front.webp",
-    "productos/323419-164/04-3-4-rear.webp",
-    "productos/323419-164/05-front.webp",
-    "productos/323419-164/06-rear.webp",
-    "productos/323419-164/07-top-down.webp",
-    "productos/323419-164/08-outsole.webp"
+    "productos/323419-164/01.png",
+    "productos/323419-164/02.png",
+    "productos/323419-164/03.png",
+    "productos/323419-164/04.png",
+    "productos/323419-164/05.png",
+    "productos/323419-164/06.png",
+    "productos/323419-164/07.png"
   ],
   "22": [
     "productos/IR4727-100/01-lateral.webp",
@@ -231,14 +228,13 @@ const sourceLinkPhotos = {
     "productos/IR4727-100/08-outsole.webp"
   ],
   "23": [
-    "productos/IR4714-100/01-lateral.webp",
-    "productos/IR4714-100/02-medial.webp",
-    "productos/IR4714-100/03-3-4-front.webp",
-    "productos/IR4714-100/04-3-4-rear.webp",
-    "productos/IR4714-100/05-front.webp",
-    "productos/IR4714-100/06-rear.webp",
-    "productos/IR4714-100/07-top-down.webp",
-    "productos/IR4714-100/08-outsole.webp"
+    "productos/IR4714-100/01.png",
+    "productos/IR4714-100/02.png",
+    "productos/IR4714-100/03.png",
+    "productos/IR4714-100/04.png",
+    "productos/IR4714-100/05.png",
+    "productos/IR4714-100/06.png",
+    "productos/IR4714-100/07.png"
   ],
   "24": [
     "productos/DR8784-005/01-lateral.webp",
@@ -251,24 +247,22 @@ const sourceLinkPhotos = {
     "productos/DR8784-005/08-outsole.webp"
   ],
   "25": [
-    "productos/AR3762-001/01-lateral.webp",
-    "productos/AR3762-001/02-medial.webp",
-    "productos/AR3762-001/03-3-4-front.webp",
-    "productos/AR3762-001/04-3-4-rear.webp",
-    "productos/AR3762-001/05-front.webp",
-    "productos/AR3762-001/06-rear.webp",
-    "productos/AR3762-001/07-top-down.webp",
-    "productos/AR3762-001/08-outsole.webp"
+    "productos/AR3762-001/01.png",
+    "productos/AR3762-001/02.png",
+    "productos/AR3762-001/03.png",
+    "productos/AR3762-001/04.png",
+    "productos/AR3762-001/05.png",
+    "productos/AR3762-001/06.png",
+    "productos/AR3762-001/07.png"
   ],
   "26": [
-    "productos/IV5197-201/01-lateral.webp",
-    "productos/IV5197-201/02-medial.webp",
-    "productos/IV5197-201/03-3-4-front.webp",
-    "productos/IV5197-201/04-3-4-rear.webp",
-    "productos/IV5197-201/05-front.webp",
-    "productos/IV5197-201/06-rear.webp",
-    "productos/IV5197-201/07-top-down.webp",
-    "productos/IV5197-201/08-outsole.webp"
+    "productos/IV5197-201/01.png",
+    "productos/IV5197-201/02.png",
+    "productos/IV5197-201/03.png",
+    "productos/IV5197-201/04.png",
+    "productos/IV5197-201/05.png",
+    "productos/IV5197-201/06.png",
+    "productos/IV5197-201/07.png"
   ],
   "27": [
     "productos/CU4152-101/01-lateral.webp",
@@ -311,24 +305,22 @@ const sourceLinkPhotos = {
     "productos/553560-081/08-outsole.webp"
   ],
   "31": [
-    "productos/HV4775-001/01-lateral.webp",
-    "productos/HV4775-001/02-medial.webp",
-    "productos/HV4775-001/03-3-4-front.webp",
-    "productos/HV4775-001/04-3-4-rear.webp",
-    "productos/HV4775-001/05-front.webp",
-    "productos/HV4775-001/06-rear.webp",
-    "productos/HV4775-001/07-top-down.webp",
-    "productos/HV4775-001/08-outsole.webp"
+    "productos/HV4775-001/01.png",
+    "productos/HV4775-001/02.png",
+    "productos/HV4775-001/03.png",
+    "productos/HV4775-001/04.png",
+    "productos/HV4775-001/05.png",
+    "productos/HV4775-001/06.png",
+    "productos/HV4775-001/07.png"
   ],
   "32": [
-    "productos/HQ8034-700/01-lateral.webp",
-    "productos/HQ8034-700/02-medial.webp",
-    "productos/HQ8034-700/03-3-4-front.webp",
-    "productos/HQ8034-700/04-3-4-rear.webp",
-    "productos/HQ8034-700/05-front.webp",
-    "productos/HQ8034-700/06-rear.webp",
-    "productos/HQ8034-700/07-top-down.webp",
-    "productos/HQ8034-700/08-outsole.webp"
+    "productos/HQ8034-700/01.png",
+    "productos/HQ8034-700/02.png",
+    "productos/HQ8034-700/03.png",
+    "productos/HQ8034-700/04.png",
+    "productos/HQ8034-700/05.png",
+    "productos/HQ8034-700/06.png",
+    "productos/HQ8034-700/07.png"
   ],
   "33": [
     "productos/IQ0213-685/01-lateral.webp",
@@ -341,14 +333,13 @@ const sourceLinkPhotos = {
     "productos/IQ0213-685/08-outsole.webp"
   ],
   "34": [
-    "productos/CW2626-008/01-lateral.webp",
-    "productos/CW2626-008/02-medial.webp",
-    "productos/CW2626-008/03-3-4-front.webp",
-    "productos/CW2626-008/04-3-4-rear.webp",
-    "productos/CW2626-008/05-front.webp",
-    "productos/CW2626-008/06-rear.webp",
-    "productos/CW2626-008/07-top-down.webp",
-    "productos/CW2626-008/08-outsole.webp"
+    "productos/CW2626-008/01.png",
+    "productos/CW2626-008/02.png",
+    "productos/CW2626-008/03.png",
+    "productos/CW2626-008/04.png",
+    "productos/CW2626-008/05.png",
+    "productos/CW2626-008/06.png",
+    "productos/CW2626-008/07.png"
   ],
   "35": [
     "productos/HQ7980-001/01-lateral.webp",
@@ -371,24 +362,22 @@ const sourceLinkPhotos = {
     "productos/IM4026-100/08-outsole.webp"
   ],
   "37": [
-    "productos/IO2829-600/01-lateral.webp",
-    "productos/IO2829-600/02-medial.webp",
-    "productos/IO2829-600/03-3-4-front.webp",
-    "productos/IO2829-600/04-3-4-rear.webp",
-    "productos/IO2829-600/05-front.webp",
-    "productos/IO2829-600/06-rear.webp",
-    "productos/IO2829-600/07-top-down.webp",
-    "productos/IO2829-600/08-outsole.webp"
+    "productos/IO2829-600/01.png",
+    "productos/IO2829-600/02.png",
+    "productos/IO2829-600/03.png",
+    "productos/IO2829-600/04.png",
+    "productos/IO2829-600/05.png",
+    "productos/IO2829-600/06.png",
+    "productos/IO2829-600/07.png"
   ],
   "38": [
-    "productos/IV6811-001/01-lateral.webp",
-    "productos/IV6811-001/02-medial.webp",
-    "productos/IV6811-001/03-3-4-front.webp",
-    "productos/IV6811-001/04-3-4-rear.webp",
-    "productos/IV6811-001/05-front.webp",
-    "productos/IV6811-001/06-rear.webp",
-    "productos/IV6811-001/07-top-down.webp",
-    "productos/IV6811-001/08-outsole.webp"
+    "productos/IV6811-001/01.png",
+    "productos/IV6811-001/02.png",
+    "productos/IV6811-001/03.png",
+    "productos/IV6811-001/04.png",
+    "productos/IV6811-001/05.png",
+    "productos/IV6811-001/06.png",
+    "productos/IV6811-001/07.png"
   ],
   "39": [
     "productos/IR0519-600/01-lateral.webp",
@@ -421,14 +410,13 @@ const sourceLinkPhotos = {
     "productos/IR0519-003/08-outsole.webp"
   ],
   "42": [
-    "productos/AQ9214-012/01-lateral.webp",
-    "productos/AQ9214-012/02-medial.webp",
-    "productos/AQ9214-012/03-3-4-front.webp",
-    "productos/AQ9214-012/04-3-4-rear.webp",
-    "productos/AQ9214-012/05-front.webp",
-    "productos/AQ9214-012/06-rear.webp",
-    "productos/AQ9214-012/07-top-down.webp",
-    "productos/AQ9214-012/08-outsole.webp"
+    "productos/AQ9214-012/01.png",
+    "productos/AQ9214-012/02.png",
+    "productos/AQ9214-012/03.png",
+    "productos/AQ9214-012/04.png",
+    "productos/AQ9214-012/05.png",
+    "productos/AQ9214-012/06.png",
+    "productos/AQ9214-012/07.png"
   ],
   "43": [
     "productos/IB6644-001/01-lateral.webp",
@@ -441,12 +429,61 @@ const sourceLinkPhotos = {
     "productos/IB6644-001/08-outsole.webp"
   ],
   "44": [
-    "productos/IM6969-451/01-lateral.webp",
-    "productos/IM6969-451/02-medial.webp",
-    "productos/IM6969-451/04-3-4-rear.webp",
-    "productos/IM6969-451/05-front.webp",
-    "productos/IM6969-451/06-rear.webp",
-    "productos/IM6969-451/07-top-down.webp",
-    "productos/IM6969-451/08-outsole.webp"
+    "productos/IM6969-451/01.png",
+    "productos/IM6969-451/02.png",
+    "productos/IM6969-451/03.png",
+    "productos/IM6969-451/04.png",
+    "productos/IM6969-451/05.png",
+    "productos/IM6969-451/06.png",
+    "productos/IM6969-451/07.png"
+  ],
+  "49": [
+    "productos/HQ2186-100/01.png",
+    "productos/HQ2186-100/02.png",
+    "productos/HQ2186-100/03.png",
+    "productos/HQ2186-100/04.png",
+    "productos/HQ2186-100/05.png",
+    "productos/HQ2186-100/06.png",
+    "productos/HQ2186-100/07.png"
+  ],
+  "56": [
+    "productos/IV5728-657/01.png",
+    "productos/IV5728-657/02.png",
+    "productos/IV5728-657/03.png",
+    "productos/IV5728-657/04.png",
+    "productos/IV5728-657/05.png",
+    "productos/IV5728-657/06.png",
+    "productos/IV5728-657/07.png"
+  ],
+  "57": [
+    "productos/II6294-600/01.png",
+    "productos/II6294-600/02.png",
+    "productos/II6294-600/03.png",
+    "productos/II6294-600/04.png",
+    "productos/II6294-600/05.png",
+    "productos/II6294-600/06.png",
+    "productos/II6294-600/07.png"
+  ],
+  "58": [
+    "productos/IR0871-600/01.png",
+    "productos/IR0871-600/02.png",
+    "productos/IR0871-600/03.png",
+    "productos/IR0871-600/04.png",
+    "productos/IR0871-600/05.png",
+    "productos/IR0871-600/06.png",
+    "productos/IR0871-600/07.png"
+  ],
+  "65": [
+    "productos/580603-006/01.png",
+    "productos/580603-006/02.png",
+    "productos/580603-006/03.png",
+    "productos/580603-006/04.png",
+    "productos/580603-006/05.png",
+    "productos/580603-006/06.png",
+    "productos/580603-006/07.png"
+  ],
+  "67": [
+    "productos/IZ1694-600/01.png",
+    "productos/IZ1694-600/02.png"
   ]
 };

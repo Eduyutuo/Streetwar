@@ -65,7 +65,7 @@ const inventory=[
 {group:'J',category:'Jordan Retro 4',name:'Air Jordan 4 Retro OG “Bred”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/IX8180-001/01-lateral.webp',sku:'IX8180-001',source:'https://stockx.com/air-jordan-4-retro-og-bred-2026',note:''},
 {group:'J',category:'Nike Air Force 1',name:'Nike Air Force 1 Low ’07 Premium “Black Patent”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/IX8180-001/01-lateral.webp',sku:'IX4857-001',source:'https://stockx.com/nike-air-force-1-low-07-premium-black-patent',note:''},
 {group:'J',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low “Grey Cement”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/580603-006/01-lateral.webp',sku:'580603-006',source:'https://stockx.com/air-jordan-son-of-mars-low-grey-cement',note:''},
-{group:'J',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low “Black Cement”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/IR0519-006/01-lateral.webp',sku:'IR0519-006',source:'https://stockx.com/jordan-son-of-mars-low-black-cement',note:''},
+{group:'J',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low “Black Cement”',sizes:'CONSULTAR',price:null,audience:'Hombre',image:'productos/580603-002/01-lateral.webp',sku:'580603-002',source:'https://stockx.com/jordan-son-of-mars-low-black-cement',note:''},
 {group:'J',category:'Jordan Retro 3',name:'Air Jordan 3 Retro TEX “Lola Bunny”',sizes:'CONSULTAR',price:null,audience:'Mujer',image:'productos/IZ1694-600/01-lateral.webp',sku:'IZ1694-600',source:'https://stockx.com/air-jordan-3-retro-tex-starfish-womens',note:''},
 {group:'J',category:'Nike Mind',name:'Nike Mind 001 “Black Chrome”',sizes:'36–43',price:null,audience:'Hombre',image:'productos/HQ4307-001/01-lateral.webp',sku:'HQ4307-001',source:'https://stockx.com/nike-mind-001-slide-black-chrome',note:''},
 {group:'J',category:'Nike Mind',name:'Nike Mind 001 “Light Smoke Grey”',sizes:'36–43',price:null,audience:'Hombre',image:'productos/HQ4307-003/01-lateral.webp',sku:'HQ4307-003',source:'https://stockx.com/nike-mind-001-slide-light-smoke-grey',note:''},
@@ -110,7 +110,8 @@ const spreadsheetMetadata=[
   ['CW2626-008','https://www.footlocker.com/product/~/W2626008.html','Poner fondo blanco.']
 ];
 spreadsheetMetadata.forEach(([sku,source,note],index)=>Object.assign(inventory[index],{sku,source,note}));
-inventory.forEach((item,index)=>{item.image=`360/id-${index}/img01.jpg`;});
+const studioPhotoSkus=new Set(['IQ0205-100','II1254-001','323419-164','IR4714-100','AR3762-001','IV5197-201','HV4775-001','HQ8034-700','CW2626-008','IO2829-600','IV6811-001','AQ9214-012','IM6969-451','HQ2186-100','IV5728-657','II6294-600','IR0871-600','580603-006','IZ1694-600']);
+inventory.forEach((item,index)=>{item.image=studioPhotoSkus.has(item.sku)?`productos/${item.sku}/01.png`:`360/id-${index}/img01.jpg`;});
 const exclusiveProducts=new Set([
   'Air Jordan 9 Retro OG “Space Jam”',
   'Air Jordan 4 x J Balvin “Amazonas”',

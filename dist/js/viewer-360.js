@@ -1,10 +1,9 @@
 (function () {
   // IDs de productos que tienen secuencia 360° descargada en assets/360/id-<id>/img01..img36.jpg
   const AVAILABLE_IDS = new Set([
-    0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23,
-    24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44,
-    45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58,
-    59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70,
+    0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 22,
+    24, 27, 28, 29, 30, 33, 35, 36, 39, 40, 41, 43, 45, 46, 47,
+    48, 50, 51, 52, 53, 54, 55, 59, 60, 61, 62, 63, 64, 66, 68, 69, 70,
   ]);
 
   function resolveConfig(id) {
@@ -77,7 +76,7 @@
     const total = cfg.frames;
     const urls = Array.from({ length: total }, (_, i) => {
       const n = String(i + 1).padStart(2, '0');
-      return `${cfg.folder}/img${n}.jpg?v=20261217-v16`;
+      return `${cfg.folder}/img${n}.jpg?v=20261218-v1`;
     });
 
     // Precarga en segundo plano

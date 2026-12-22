@@ -111,7 +111,8 @@ const spreadsheetMetadata=[
 ];
 spreadsheetMetadata.forEach(([sku,source,note],index)=>Object.assign(inventory[index],{sku,source,note}));
 const studioPhotoSkus=new Set(['IQ0205-100','II1254-001','323419-164','IR4714-100','AR3762-001','IV5197-201','HV4775-001','HQ8034-700','CW2626-008','IO2829-600','IV6811-001','AQ9214-012','IM6969-451','HQ2186-100','IV5728-657','II6294-600','IR0871-600','580603-006','IZ1694-600']);
-inventory.forEach((item,index)=>{item.image=studioPhotoSkus.has(item.sku)?`productos/${item.sku}/01.png`:`360/id-${index}/img01.jpg`;});
+const customMainPhoto={'CT1117-100':'productos/CT1117-100/01-lateral.jpg'};
+inventory.forEach((item,index)=>{item.image=customMainPhoto[item.sku]||(studioPhotoSkus.has(item.sku)?`productos/${item.sku}/01.png`:`360/id-${index}/img01.jpg`);});
 const exclusiveProducts=new Set([
   'Air Jordan 9 Retro OG “Space Jam”',
   'Air Jordan 4 x J Balvin “Amazonas”',

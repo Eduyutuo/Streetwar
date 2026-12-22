@@ -446,6 +446,14 @@ const galleries = {
     "productos/HQ2186-100/06.png",
     "productos/HQ2186-100/07.png"
   ],
+  "50": [
+    "productos/CT1117-100/01-lateral.jpg",
+    "productos/CT1117-100/02-medial.jpg",
+    "productos/CT1117-100/03-3-4-par.jpg",
+    "productos/CT1117-100/04-cenital.jpg",
+    "productos/CT1117-100/05-trasera.jpg",
+    "productos/CT1117-100/06-suela.jpg"
+  ],
   "56": [
     "productos/IV5728-657/01.png",
     "productos/IV5728-657/02.png",

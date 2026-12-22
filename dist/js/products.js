@@ -65,7 +65,7 @@ const inventory=[
 {group:'J',category:'Jordan Retro 4',name:'Air Jordan 4 Retro OG “Bred”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/IX8180-001/01-lateral.webp',sku:'IX8180-001',source:'https://stockx.com/air-jordan-4-retro-og-bred-2026',note:''},
 {group:'J',category:'Nike Air Force 1',name:'Nike Air Force 1 Low ’07 Premium “Black Patent”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/IX8180-001/01-lateral.webp',sku:'IX4857-001',source:'https://stockx.com/nike-air-force-1-low-07-premium-black-patent',note:''},
 {group:'J',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low “Grey Cement”',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/580603-006/01-lateral.webp',sku:'580603-006',source:'https://stockx.com/air-jordan-son-of-mars-low-grey-cement',note:''},
-{group:'J',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low “Black Cement”',sizes:'CONSULTAR',price:null,audience:'Hombre',image:'productos/580603-002/01-lateral.webp',sku:'580603-002',source:'https://stockx.com/jordan-son-of-mars-low-black-cement',note:''},
+{group:'J',category:'Jordan Hybrid / Otros',name:'Jordan Son Of Mars Low “Grey Cement” GS',sizes:'CONSULTAR',price:null,audience:'Unisex',image:'productos/IR0519-006/01-lateral.jpg',sku:'IR0519-006',source:'https://stockx.com/air-jordan-son-of-mars-low-grey-cement-gs',note:''},
 {group:'J',category:'Jordan Retro 3',name:'Air Jordan 3 Retro TEX “Lola Bunny”',sizes:'CONSULTAR',price:null,audience:'Mujer',image:'productos/IZ1694-600/01-lateral.webp',sku:'IZ1694-600',source:'https://stockx.com/air-jordan-3-retro-tex-starfish-womens',note:''},
 {group:'J',category:'Nike Mind',name:'Nike Mind 001 “Black Chrome”',sizes:'36–43',price:null,audience:'Hombre',image:'productos/HQ4307-001/01-lateral.webp',sku:'HQ4307-001',source:'https://stockx.com/nike-mind-001-slide-black-chrome',note:''},
 {group:'J',category:'Nike Mind',name:'Nike Mind 001 “Light Smoke Grey”',sizes:'36–43',price:null,audience:'Hombre',image:'productos/HQ4307-003/01-lateral.webp',sku:'HQ4307-003',source:'https://stockx.com/nike-mind-001-slide-light-smoke-grey',note:''},
@@ -111,7 +111,7 @@ const spreadsheetMetadata=[
 ];
 spreadsheetMetadata.forEach(([sku,source,note],index)=>Object.assign(inventory[index],{sku,source,note}));
 const studioPhotoSkus=new Set(['IQ0205-100','II1254-001','323419-164','IR4714-100','AR3762-001','IV5197-201','HV4775-001','HQ8034-700','CW2626-008','IO2829-600','IV6811-001','AQ9214-012','IM6969-451','HQ2186-100','IV5728-657','II6294-600','IR0871-600','580603-006','IZ1694-600']);
-const customMainPhoto={'CT1117-100':'productos/CT1117-100/01-lateral.jpg'};
+const customMainPhoto={'CT1117-100':'productos/CT1117-100/01-lateral.jpg','IR0519-006':'productos/IR0519-006/01-lateral.jpg'};
 inventory.forEach((item,index)=>{item.image=customMainPhoto[item.sku]||(studioPhotoSkus.has(item.sku)?`productos/${item.sku}/01.png`:`360/id-${index}/img01.jpg`);});
 const exclusiveProducts=new Set([
   'Air Jordan 9 Retro OG “Space Jam”',
@@ -179,15 +179,15 @@ if(grid){
               ${window.STREETWAR_3D_DEMO ? window.STREETWAR_3D_DEMO.getCardBadge(pIndex) : ''}
             </div>
             <a href="${detailUrl(p)}" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
-              <img class="main-card-img" src="assets/${photos[0]}?v=20261216" alt="${p.name}" loading="lazy">
+              <img class="main-card-img" src="assets/${photos[0]}?v=20261221-v2" alt="${p.name}" loading="lazy">
             </a>
           </div>
 
           ${photos.length > 1 ? `
             <div class="product-thumbs-bar" aria-label="Ángulos y variantes">
               ${photos.map((photo, phIdx) => `
-                <button type="button" class="product-thumb-item ${phIdx===0?'active':''}" data-thumb-src="assets/${photo}?v=20261125-output-catalog" aria-label="Vista ${phIdx+1}">
-                  <img src="assets/${photo}?v=20261125-output-catalog" alt="">
+                <button type="button" class="product-thumb-item ${phIdx===0?'active':''}" data-thumb-src="assets/${photo}?v=20261221-v2" aria-label="Vista ${phIdx+1}">
+                  <img src="assets/${photo}?v=20261221-v2" alt="">
                 </button>
               `).join('')}
             </div>
@@ -204,7 +204,7 @@ if(grid){
               ${photos.length > 1 ? `
                 <div class="product-thumbs-dots" aria-label="Variantes">
                   ${photos.map((photo, phIdx) => `
-                    <button type="button" class="product-thumb-dot ${phIdx===0?'active':''}" data-thumb-src="assets/${photo}?v=20261125-output-catalog" aria-label="Variante ${phIdx+1}"></button>
+                    <button type="button" class="product-thumb-dot ${phIdx===0?'active':''}" data-thumb-src="assets/${photo}?v=20261221-v2" aria-label="Variante ${phIdx+1}"></button>
                   `).join('')}
                 </div>
               ` : ''}

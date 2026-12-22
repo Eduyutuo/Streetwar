@@ -186,15 +186,15 @@ if(grid){
               ${window.STREETWAR_3D_DEMO ? window.STREETWAR_3D_DEMO.getCardBadge(pIndex) : ''}
             </div>
             <a href="${detailUrl(p)}" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
-              <img class="main-card-img" src="assets/${photos[0]}?v=20261221-v3" alt="${p.name}" loading="lazy">
+              <img class="main-card-img" src="assets/${photos[0]}?v=20261221-v4" alt="${p.name}" loading="lazy">
             </a>
           </div>
 
           ${photos.length > 1 ? `
             <div class="product-thumbs-bar" aria-label="Ángulos y variantes">
               ${photos.map((photo, phIdx) => `
-                <button type="button" class="product-thumb-item ${phIdx===0?'active':''}" data-thumb-src="assets/${photo}?v=20261221-v2" aria-label="Vista ${phIdx+1}">
-                  <img src="assets/${photo}?v=20261221-v2" alt="">
+                <button type="button" class="product-thumb-item ${phIdx===0?'active':''}" data-thumb-src="assets/${photo}?v=20261221-v4" aria-label="Vista ${phIdx+1}">
+                  <img src="assets/${photo}?v=20261221-v4" alt="">
                 </button>
               `).join('')}
             </div>
@@ -211,7 +211,7 @@ if(grid){
               ${photos.length > 1 ? `
                 <div class="product-thumbs-dots" aria-label="Variantes">
                   ${photos.map((photo, phIdx) => `
-                    <button type="button" class="product-thumb-dot ${phIdx===0?'active':''}" data-thumb-src="assets/${photo}?v=20261221-v2" aria-label="Variante ${phIdx+1}"></button>
+                    <button type="button" class="product-thumb-dot ${phIdx===0?'active':''}" data-thumb-src="assets/${photo}?v=20261221-v4" aria-label="Variante ${phIdx+1}"></button>
                   `).join('')}
                 </div>
               ` : ''}

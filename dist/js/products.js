@@ -162,6 +162,13 @@ if(grid){
       ? [...items].sort((a, b) => window.STREETWAR_3D_DEMO.getSortRank(inventory.indexOf(a)) - window.STREETWAR_3D_DEMO.getSortRank(inventory.indexOf(b)))
       : items;
 
+    const segmentBadge = p => {
+      if (p.name.includes('GS')) return 'NIÑO';
+      if (p.audience === 'Hombre') return 'HOMBRE';
+      if (p.audience === 'Mujer') return 'MUJER';
+      return 'ADULTO';
+    };
+
     grid.innerHTML=orderedItems.length?orderedItems.map(p=>{
       const originalPrice = p.price ? Math.round(p.price * 1.35) : null;
       const formattedCurrent = money(p.price);
@@ -172,14 +179,14 @@ if(grid){
       return `
         <article class="product" data-category="${p.category}" data-product-index="${pIndex}">
           <div class="product-media shoe">
-            <!-- Badges superpuestos: descuento + exclusivo -->
+            <!-- Badges superpuestos: segmento (NIÑO / HOMBRE / MUJER / ADULTO) -->
             <div class="card-badges">
-              ${originalPrice ? `<span class="badge-discount">-26%</span>` : (p.price === null ? `<span class="badge-consult">CONSULTAR</span>` : '')}
-              ${exclusiveProducts.has(p.name) ? `<span class="badge-exclusive">EXCLUSIVO</span>` : ''}
+              <span class="badge-discount">${segmentBadge(p)}</span>
+              ${p.price === null ? `<span class="badge-consult">CONSULTAR</span>` : ''}
               ${window.STREETWAR_3D_DEMO ? window.STREETWAR_3D_DEMO.getCardBadge(pIndex) : ''}
             </div>
             <a href="${detailUrl(p)}" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
-              <img class="main-card-img" src="assets/${photos[0]}?v=20261221-v2" alt="${p.name}" loading="lazy">
+              <img class="main-card-img" src="assets/${photos[0]}?v=20261221-v3" alt="${p.name}" loading="lazy">
             </a>
           </div>
 
